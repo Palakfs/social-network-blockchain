@@ -1,13 +1,15 @@
-# Sample Hardhat Project
+# Decentralized Social Network (Web3 DApp)
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+A censorship-resistant social network built on the Ethereum blockchain. Users can create posts that live forever on the blockchain and tip content creators with ETH.
 
-Try running some of the following tasks:
+## 🚀 Features
+- **Immutable Posts:** Posts are stored directly on the blockchain and cannot be censored or deleted.
+- **Tipping System:** Users can send ETH tips directly to post authors.
+- **Decentralized:** No central server controls the data; it lives on the network.
+- **Web3 Integration:** Seamless login and transaction signing via MetaMask.
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.js
-```
+## 🛠️ Tech Stack
+- **Blockchain:** Solidity (v0.8.27), Hardhat (Local Environment)
+- **Frontend:** React (Vite), Ethers.js (Blockchain interaction)
+  
+<img width="1382" height="652" alt="social-network" src="https://github.com/user-attachments/assets/8ff8931f-25f9-4f18-8d07-5e4e23e902d5" />
